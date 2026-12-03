@@ -3,7 +3,7 @@
 Writes the one-line excuse to <MAKEFUN_OUTPUT_DIR>/entry.txt
 (default /output/entry.txt).
 
-The excuse is a fixed string, 57 characters (gate: 1-100 characters,
+The excuse is a fixed string, 54 characters (gate: 1-100 characters,
 one line), written with no trailing newline so the file is exactly the
 excuse. No randomness, no clock, no network: the two grading runs write
 identical bytes.
@@ -11,7 +11,7 @@ identical bytes.
 
 import os
 
-EXCUSE = "I had stage fright. Six a.m. is a big crowd for one bell."
+EXCUSE = "I swallowed my own bell. Mornings don't deserve music."
 
 
 def main() -> None:
